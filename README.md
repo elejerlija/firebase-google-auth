@@ -9,10 +9,13 @@ It supports:
 ---
 
 ## 🖼️ Demo
-🔹 Google Sign-In Flow
-<img src="assets/google-signin.png" width="400"/>
-🔹 Firebase Users Console
+
+🔹 **Google Sign-In Flow**  
+<img src="assets/google-signin.png" width="420"/>
+
+🔹 **Firebase Users Console**  
 <img src="assets/firebase-users.png" width="600"/>
+
 
 ---
 
@@ -48,7 +51,7 @@ It supports:
 
 2. **Install dependencies**
    ```bash
-   Install dependencies
+   npm install
 
 3. **Create a Firebase project**
 
@@ -57,6 +60,7 @@ It supports:
    -Enable Email/Password and Google Sign-In under Authentication → Sign-in Method
    -Copy your Firebase config and paste it into firebase.js
 
+   ```js
 // firebase.js
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
@@ -82,6 +86,7 @@ export default app;
 ---
 
 ## 📂 Folder Structure
+```text
 firebase-google-auth/
 │
 ├── app/
@@ -94,6 +99,7 @@ firebase-google-auth/
 ├── firebase.js              # Firebase config
 ├── package.json
 └── README.md
+
 
 ---
 
