@@ -104,5 +104,4 @@ firebase-google-auth/
 
 ---
 
-## 👨‍💻 Author
-**Elë Jerlija**
+
