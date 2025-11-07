@@ -2,9 +2,9 @@
 
 This project demonstrates a simple yet functional authentication system built with **React Native (Expo Router)** and **Firebase Authentication**.  
 It supports:
-- Email & password login
-- Google Sign-In (Web only)
-- Secure session handling
+- Email & password login  
+- Google Sign-In (Web only)  
+- Secure session handling  
 
 ---
 
@@ -20,12 +20,12 @@ It supports:
 
 ## 🚀 Features
 
-- ✅ User registration with validation
-- ✅ Login with email & password
-- ✅ Google Sign-In via `signInWithPopup` (works on **web only**)
-- ✅ Firebase session persistence
-- ✅ Error handling for invalid credentials
-- ✅ Clean and minimal UI built with React Native components
+- ✅ User registration with validation  
+- ✅ Login with email & password  
+- ✅ Google Sign-In via `signInWithPopup` (works on **web only**)  
+- ✅ Firebase session persistence  
+- ✅ Error handling for invalid credentials  
+- ✅ Clean and minimal UI built with React Native components  
 
 ---
 
@@ -43,23 +43,24 @@ It supports:
 
 ## ⚙️ Setup Instructions
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/elejerlija/firebase-google-auth.git
-   cd firebase-google-auth
+### 1. Clone the repository
+```bash
+git clone https://github.com/elejerlija/firebase-google-auth.git
+cd firebase-google-auth
 ```
-2. **Install dependencies**
-   ```bash
-   npm install
+
+### 2. Install dependencies
+```bash
+npm install
 ```
-3. **Create a Firebase project**
 
-   -Go to Firebase Console
-   -Create a new project
-   -Enable Email/Password and Google Sign-In under Authentication → Sign-in Method
-   -Copy your Firebase config and paste it into firebase.js
+### 3. Create a Firebase project
+- Go to [Firebase Console](https://console.firebase.google.com/)
+- Create a new project  
+- Enable **Email/Password** and **Google Sign-In** under **Authentication → Sign-in Method**  
+- Copy your Firebase config and paste it into `firebase.js`
 
-   ```js
+```js
 // firebase.js
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
@@ -78,9 +79,10 @@ export const auth = getAuth(app);
 export default app;
 ```
 
-4. **Run the app in web mode**
-   ```bash
-   npx expo start --web
+### 4. Run the app in web mode
+```bash
+npx expo start --web
+```
 
 ---
 
@@ -99,7 +101,8 @@ firebase-google-auth/
 ├── package.json
 └── README.md
 ```
+
 ---
 
 ## 👨‍💻 Author
-Elë Jerlija
+**Elë Jerlija**
