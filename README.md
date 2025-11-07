@@ -16,7 +16,6 @@ It supports:
 🔹 **Firebase Users Console**  
 <img src="assets/firebase-users.png" width="600"/>
 
-
 ---
 
 ## 🚀 Features
@@ -48,11 +47,11 @@ It supports:
    ```bash
    git clone https://github.com/elejerlija/firebase-google-auth.git
    cd firebase-google-auth
-
+```
 2. **Install dependencies**
    ```bash
    npm install
-
+```
 3. **Create a Firebase project**
 
    -Go to Firebase Console
@@ -77,7 +76,7 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 export default app;
-
+```
 
 4. **Run the app in web mode**
    ```bash
@@ -99,8 +98,7 @@ firebase-google-auth/
 ├── firebase.js              # Firebase config
 ├── package.json
 └── README.md
-
-
+```
 ---
 
 ## 👨‍💻 Author
